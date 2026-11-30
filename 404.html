@@ -9,10 +9,9 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..700&display=swap">
 <style>
+  @font-face { font-family: "Archivo"; font-weight: 400; font-stretch: 100%; font-display: swap; src: url(/fonts/archivo-400.woff2) format("woff2"); }
+  @font-face { font-family: "Archivo"; font-weight: 500; font-stretch: 125%; font-display: swap; src: url(/fonts/archivo-500-wide.woff2) format("woff2"); }
   :root { color-scheme: dark; --sky: #040a08; --text: #e6ece8; --soft: #9fb0a8; --m1: #3fb27f; }
   *, *::before, *::after { box-sizing: border-box; }
   body {
@@ -23,7 +22,7 @@
     -webkit-font-smoothing: antialiased;
   }
   .logo { width: min(28vw, 120px); height: auto; filter: drop-shadow(0 0 28px rgba(63, 178, 127, 0.35)); }
-  .name { margin: 0; font-size: 1.025rem; font-weight: 500; font-variation-settings: "wdth" 125; letter-spacing: 0.32em; text-transform: uppercase; color: var(--text); }
+  .name { margin: 0; font-size: 1.025rem; font-weight: 500; font-stretch: 125%; letter-spacing: 0.32em; text-transform: uppercase; color: var(--text); }
   p { margin: 0; color: var(--soft); }
   a { color: var(--text); text-decoration-color: var(--m1); text-underline-offset: 4px; }
   a:focus-visible { outline: 2px solid var(--m1); outline-offset: 3px; border-radius: 2px; }
